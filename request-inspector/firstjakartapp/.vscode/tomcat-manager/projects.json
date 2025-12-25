@@ -1,0 +1,38 @@
+[
+  {
+    "id": "proj_miqol6k5_9t8_1",
+    "name": "firstjakartapp",
+    "projectPath": "c:\\Users\\Qusai\\Documents\\ILISI_S3\\JAKARTA\\firstjakartapp",
+    "contextPath": "ROOT",
+    "build": {
+      "type": "maven",
+      "buildCommand": "mvn clean package",
+      "outputDirectory": "target",
+      "warFileName": "firstjakartapp.war",
+      "autoBuild": true
+    },
+    "hotDeploy": {
+      "enabled": true,
+      "watchExtensions": [
+        "java",
+        "jsp",
+        "html",
+        "css",
+        "js",
+        "xml"
+      ],
+      "excludeDirectories": [
+        "node_modules",
+        ".git",
+        "target"
+      ],
+      "deployDelay": 1000,
+      "restartApp": false
+    },
+    "environmentVariables": {},
+    "jvmArgs": [],
+    "createdAt": "2025-12-04T00:11:51.797Z",
+    "lastModified": "2025-12-04T00:11:51.797Z",
+    "enabled": true
+  }
+]
